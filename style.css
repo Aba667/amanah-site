@@ -5,15 +5,15 @@
   font-display: swap;
 }
 
-/* Brun du logo, rose tiré du rouge de la Sauce piment, vert du Nokoss */
+/* Couleurs des étiquettes Amanah : fond blanc, brun du logo, vert du Nokoss, rouge de la Sauce piment */
 :root {
-  --rose: #fbe3e3;
-  --petale: #f6c8cd;
-  --framboise: #a8375a;
+  --clair: #f9eee0;
+  --petale: #f1d8bc;
   --brun: #8f5a31;
   --vert: #5f7326;
-  --encre: #4a2c22;
-  --gris: #75594e;
+  --rouge: #b8343c;
+  --encre: #3a2616;
+  --gris: #6b5a4c;
   font-family: DM Sans, sans-serif;
   font-size: 17px;
   line-height: 1.6;
@@ -29,7 +29,7 @@ a { color: inherit; }
 a:focus-visible { outline: 3px solid var(--encre); outline-offset: 3px; }
 img { display: block; width: 100%; height: auto; }
 h1, h2, h3 { font-weight: 600; line-height: 1.12; letter-spacing: -.02em; text-wrap: balance; }
-h1, h2 { color: var(--framboise); }
+h1, h2 { color: var(--brun); }
 h2 { font-size: clamp(30px, 3.4vw, 44px); }
 
 .wrap { width: min(1120px, 100% - 80px); margin-inline: auto; }
@@ -37,24 +37,23 @@ h2 { font-size: clamp(30px, 3.4vw, 44px); }
 .skip { position: absolute; z-index: 3; left: 16px; top: 16px; padding: 8px 16px; background: #fff; border-radius: 99px; transform: translateY(-200%); }
 .skip:focus { transform: none; }
 
-.header { background: var(--rose); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-block: 18px; }
 .brand { flex: none; width: 164px; }
 nav { display: flex; gap: 30px; font-size: 16px; }
 nav a { text-decoration: none; padding-block: 10px; white-space: nowrap; }
-nav a:hover { color: var(--framboise); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+nav a:hover { color: var(--vert); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
 
-.button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 22px; border-radius: 99px; background: var(--framboise); color: #fff; font-size: 16px; font-weight: 600; text-decoration: none; }
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 22px; border-radius: 99px; background: var(--vert); color: #fff; font-size: 16px; font-weight: 600; text-decoration: none; }
 .button:hover { background: var(--encre); }
 .button-large { min-height: 56px; padding-inline: 30px; font-size: 17px; }
 
 /* Bord en festons, comme en bas de l'étiquette Sauce piment */
-.feston { height: 20px; background: radial-gradient(circle at 20px 0, var(--rose) 19.500px, transparent 20px) center top / 40px 20px repeat-x; }
-.feston-haut { background: radial-gradient(circle at 20px 20px, var(--rose) 19.500px, transparent 20px) center top / 40px 20px repeat-x; }
+.feston { height: 20px; background: radial-gradient(circle at 20px 0, var(--clair) 19.500px, transparent 20px) center top / 40px 20px repeat-x; }
+.feston-haut { background: radial-gradient(circle at 20px 20px, var(--clair) 19.500px, transparent 20px) center top / 40px 20px repeat-x; }
 
 .fleur { display: block; fill: var(--petale); }
 
-.hero { background: var(--rose); overflow: hidden; }
+.hero { overflow: hidden; }
 .hero-inner { display: grid; grid-template-columns: 1fr 1.1fr; align-items: center; gap: 48px; padding-block: 0 28px; }
 .hero h1 { font-size: clamp(40px, 5.2vw, 68px); }
 .hero-copy { position: relative; z-index: 1; }
@@ -64,13 +63,14 @@ nav a:hover { color: var(--framboise); text-decoration: underline; text-decorati
 .trio img { position: relative; }
 .trio .fleur { position: absolute; left: 50%; top: 50%; width: 86%; transform: translate(-50%, -50%) rotate(12deg); }
 
-.about { display: grid; grid-template-columns: 1fr 1.15fr; align-items: center; gap: 72px; padding-block: 72px 64px; scroll-margin-top: 8px; }
+.about { background: var(--clair); }
+.about-inner { display: grid; grid-template-columns: 1fr 1.15fr; align-items: center; gap: 72px; padding-block: 48px 44px; }
 .about-photo { position: relative; width: min(100%, 390px); margin-inline: auto; padding: 14px; }
-.about-photo img { border-radius: 50%; box-shadow: 0 0 0 14px var(--rose); }
-.about-photo .fleur { position: absolute; right: 2%; bottom: 4%; width: 26%; transform: rotate(-10deg); fill: var(--framboise); }
+.about-photo img { border-radius: 50%; box-shadow: 0 0 0 14px #fff; }
+.about-photo .fleur { position: absolute; right: 2%; bottom: 4%; width: 26%; transform: rotate(-10deg); fill: var(--vert); }
 .about p { margin-top: 18px; max-width: 46ch; font-size: 19px; }
 
-.products { padding-block: 40px 84px; scroll-margin-top: 8px; }
+.products { padding-block: 56px 84px; scroll-margin-top: 8px; }
 .products-intro { text-align: center; }
 .products-intro p { margin: 12px auto 0; max-width: 46ch; font-size: 19px; }
 .pots { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; padding-block: 32px 72px; }
@@ -82,9 +82,10 @@ nav a:hover { color: var(--framboise); text-decoration: underline; text-decorati
 .duo { grid-template-columns: 39% 35%; justify-content: center; gap: 3%; width: min(100%, 500px); margin: 0; }
 .duo img { width: 100%; }
 .nokoss .fleur { fill: #e4ecc6; }
-.cafe .fleur { fill: #f3dcc6; }
+.piment .fleur { fill: #fad9ae; }
+.cafe .fleur { fill: #ecdac6; }
 .nokoss h3 { color: var(--vert); }
-.piment h3 { color: var(--framboise); }
+.piment h3 { color: var(--rouge); }
 .cafe h3 { color: var(--brun); }
 .product h3 { font-size: clamp(28px, 3vw, 38px); margin-bottom: 12px; }
 .product p { max-width: 42ch; }
@@ -94,7 +95,7 @@ nav a:hover { color: var(--framboise); text-decoration: underline; text-decorati
 .formats li { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 8px; font-weight: 600; }
 .cafe { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 64px; }
 
-.contact { background: var(--rose); padding-block: 52px 64px; text-align: center; }
+.contact { background: var(--clair); padding-block: 52px 64px; text-align: center; }
 .contact p { margin: 14px auto 26px; max-width: 54ch; }
 .contact .numero { margin: 14px auto 0; font-size: 16px; color: var(--gris); }
 
@@ -113,10 +114,10 @@ nav a:hover { color: var(--framboise); text-decoration: underline; text-decorati
   .hero-copy p { margin: 14px auto 22px; font-size: 18px; }
   .hero-copy .button { width: 100%; }
   .trio { gap: 8px; padding: 62px 10px 54px; }
-  .about { grid-template-columns: 1fr; gap: 24px; padding-block: 40px 32px; text-align: center; }
+  .about-inner { grid-template-columns: 1fr; gap: 24px; padding-block: 28px 24px; text-align: center; }
   .about-photo { width: min(82%, 320px); }
   .about p, .products-intro p { font-size: 18px; margin-top: 12px; margin-inline: auto; }
-  .products { padding-block: 24px 52px; }
+  .products { padding-block: 36px 52px; }
   .pots, .cafe { grid-template-columns: 1fr; }
   .pots { gap: 52px; padding-block: 24px 52px; }
   .cafe { gap: 20px; text-align: center; }
