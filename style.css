@@ -7,11 +7,11 @@
 
 /* Couleurs des étiquettes Amanah : fond blanc, brun du logo, vert du Nokoss, rouge de la Sauce piment */
 :root {
-  --clair: #f9eee0;
+  --clair: #fdf3e8;
   --petale: #f1d8bc;
-  --brun: #8f5a31;
-  --vert: #5f7326;
-  --rouge: #b8343c;
+  --brun: #9b5222;
+  --vert: #627b25;
+  --rouge: #ac2331;
   --encre: #3a2616;
   --gris: #6b5a4c;
   font-family: DM Sans, sans-serif;
